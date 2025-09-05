@@ -7,7 +7,7 @@ Keep in mind that not everything is worth optimizing because:
 - Benefits vary depending on the part of the application; some areas handle heavier workloads or are more critical.
 - Optimization often makes code harder to read.
 
-Tables of content:
+**Tables of contents:**
 
 [[toc]]
 
