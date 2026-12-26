@@ -1,5 +1,6 @@
 {
   "devDependencies": {
+    "photoswipe": "^5.4.4",
     "sass": "^1.77.4",
     "shiki": "^1.17.6",
     "vitepress": "^1.2.2"
