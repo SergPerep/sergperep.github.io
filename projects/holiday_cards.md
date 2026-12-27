@@ -40,7 +40,7 @@ const cards = ref(originalCards);
 
 # Holiday cards
 
-<ul class="holiday-cards-gallery">
+<ul class="holiday-cards-gallery gallery">
     <li v-for="card in cards">
         <p>{{card.desc + " | " + card.date.toLocaleDateString("en-NL", { month: "long", year: "numeric" })}}:</p>
         <img loading="lazy" width="200px" :src='baseUrl + card.name + ".jpg"' />

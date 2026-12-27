@@ -15,6 +15,7 @@ I’m a software engineer in the mornings and a comic artist and a storyteller a
  ## Projects
 
 - [Comics](/projects/comics.md)
+- [My name is Adela | Comics [EN]](/projects/comics/my-name-is-adela/en.md)
 - [Holiday cards](/projects/holiday_cards.md)
 
 ## Guides and collections
