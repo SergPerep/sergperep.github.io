@@ -8,15 +8,16 @@ I’m a software engineer in the mornings and a comic artist and a storyteller a
 
 ![image](/img/me/me_in_brussel.jpg)
 
+ ## Projects
+
+- [My name is Adela | Comics [EN]](/projects/comics/my-name-is-adela/en.md)
+- [Меня зовут Адела | Комикс [RU]](/projects/comics/my-name-is-adela/ru.md)
+- [Comics](/projects/comics.md)
+- [Holiday cards](/projects/holiday_cards.md)
+
 ## Dev blog
 
 - [Code optimization: C# .NET](/dev/code-optimization.md)
-
- ## Projects
-
-- [Comics](/projects/comics.md)
-- [My name is Adela | Comics [EN]](/projects/comics/my-name-is-adela/en.md)
-- [Holiday cards](/projects/holiday_cards.md)
 
 ## Guides and collections
 
